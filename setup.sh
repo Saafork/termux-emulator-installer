@@ -27,8 +27,9 @@ read -n 1 -s -r -p "Press any button to continue..."
 
 clear
 echo -e "We will now open the file manager for you to install the apk's downloaded."
-am start --user 0 -n com.android.documentsui/com.android.documentsui.files.FilesActivity
 read -n 1 -s -r -p "Press any button to continue..."
+am start --user 0 -n com.android.documentsui/com.android.documentsui.files.FilesActivity
+read -n 1 -s -r -p "Press any button to finish..."
 
 clear
 echo -e "FINISH"
